@@ -12,7 +12,7 @@ A small defect costs little when it is caught before water finds it, and that is
 
 ## Sun, heat and shingle wear on El Paso roofs
 
-Heat damage is the slow wear the desert sun puts on a roof one day at a time. According to National Weather Service climate data, El Paso gets about 16 days a year at 100 degrees Fahrenheit or hotter, with sunshine for about 84 percent of possible daylight. Heat and sunlight age asphalt shingles faster, and the sun-facing slopes wear first. Asphalt shingle roof repair at Lifetime uses IKO shingles.
+Heat damage is the slow wear the desert sun puts on a roof one day at a time. According to National Weather Service climate data, El Paso gets about 26 days a year at 100 degrees Fahrenheit or hotter, with sunshine for about 84 percent of possible daylight. Heat and sunlight age asphalt shingles faster, and the sun-facing slopes wear first. Asphalt shingle roof repair at Lifetime uses IKO shingles.
 
 ## Monsoon rain, wind and hail damage repair in El Paso
 
@@ -24,7 +24,7 @@ Water enters a roof at one point, and roof leak detection and repair traces it t
 
 ## Shingle, metal, tile and flat roof repair in El Paso
 
-Every roof surface is a different job, and the company covers all of them. Asphalt shingle repair, metal roof repair, tile roof repair and flat roof repair each run on Lifetime's own crews, with commercial roof repair for the larger buildings. Stone-coated steel comes from DECRA, sold since September 2026 as DECRA by IKO Metals. Foam, coating and tile work uses all the major manufacturers. Premium stone coated metal roofing carries a $1,000 rebate to ask about, and the flyer reads "Yes, this is metal." and "The beauty of a premium roof. The strength of steel."
+Every roof surface is a different job, and the company covers all of them. Asphalt shingle repair, metal roof repair, tile roof repair and flat roof repair each run on Lifetime's own crews, with commercial roof repair for the larger buildings. Stone-coated steel comes from DECRA, sold since September 2026 as DECRA by IKO Metals. Foam, coating and tile work uses all the major manufacturers. A $1,000 rebate comes with the Lifetime package (Class 3 shingles or higher), and the stone-coated metal flyer reads "Yes, this is metal." and "The beauty of a premium roof. The strength of steel."
 
 ## Roof permits and City of El Paso repair rules
 
